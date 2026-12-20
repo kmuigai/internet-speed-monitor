@@ -2698,3 +2698,4 @@ timestamp_local,timestamp_utc,status,download_mbps,upload_mbps,idle_ping_ms,jitt
 2026-12-19 19:36:30 EST,2026-12-20T00:36:56Z,OK,111.5,90.5,20.6,3.5,1.36986301369863,813.3,188.7,en0,30411,https://www.speedtest.net/result/c/f5aed162-3274-4650-8de7-a6007f204cc5
 2026-12-19 20:06:58 EST,2026-12-20T01:07:25Z,OK,46.8,65.4,20.3,5.0,0,1804.9,0,en0,30411,https://www.speedtest.net/result/c/e17a34b2-e9d0-4526-ae98-0621872e2ea0
 2026-12-19 21:29:45 EST,2026-12-20T02:30:08Z,OK,17.5,29.7,30.7,21.6,0,2014.7,917.5,en0,30411,https://www.speedtest.net/result/c/3e4d7107-b421-4eab-956b-2ba326a7ae9e
+2026-12-19 22:00:10 EST,2026-12-20T03:00:46Z,OK,12.1,10.4,75.1,21.3,0,3488.3,1459.0,en0,30411,https://www.speedtest.net/result/c/96af7ea1-0228-41d6-bc70-74f740257cfb
